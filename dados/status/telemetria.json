@@ -5,22 +5,6 @@
   "fim": "2026-12-07"
  },
  "estacoes": {
-  "65035001": {
-   "n": 180,
-   "ultimo": "2026-12-07T11:00:00"
-  },
-  "65060001": {
-   "n": 180,
-   "ultimo": "2026-12-07T11:00:00"
-  },
-  "65220001": {
-   "n": 180,
-   "ultimo": "2026-12-07T11:00:00"
-  },
-  "65310001": {
-   "n": 179,
-   "ultimo": "2026-12-07T11:00:00"
-  },
   "65365801": {
    "n": 180,
    "ultimo": "2026-12-07T11:00:00"
@@ -82,12 +66,12 @@
    "ultimo": null
   },
   "65980200": {
-   "n": 719,
-   "ultimo": "2026-12-07T11:30:00"
+   "n": 720,
+   "ultimo": "2026-12-07T11:45:00"
   },
   "65975300": {
-   "n": 710,
-   "ultimo": "2026-12-07T09:15:00"
+   "n": 711,
+   "ultimo": "2026-12-07T09:30:00"
   },
   "65960001": {
    "n": 180,
@@ -178,7 +162,12 @@
   "2026-11.parquet",
   "2026-12.parquet"
  ],
- "erros": [],
+ "erros": [
+  "65035001: HTTPError: 504 Server Error: Gateway Time-out for url: https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=65035001&dataInicio=30%2F11%2F2026&dataFim=07%2F12%2F2026",
+  "65060001: HTTPError: 504 Server Error: Gateway Time-out for url: https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=65060001&dataInicio=30%2F11%2F2026&dataFim=07%2F12%2F2026",
+  "65220001: HTTPError: 504 Server Error: Gateway Time-out for url: https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=65220001&dataInicio=30%2F11%2F2026&dataFim=07%2F12%2F2026",
+  "65310001: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+ ],
  "citacao": "ANA, webservice de telemetria (https://telemetriaws1.ana.gov.br/ServiceANA.asmx), método DadosHidrometeorologicos, dados brutos sem consistência",
- "atualizado_em": "2026-12-07T12:03:53-03:00"
+ "atualizado_em": "2026-12-07T12:19:08-03:00"
 }
