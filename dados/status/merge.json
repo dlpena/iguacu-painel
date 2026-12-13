@@ -1,18 +1,15 @@
 {
- "ok": false,
- "dias_novos": 0,
+ "ok": true,
+ "dias_novos": 7,
  "ultimo_dia": "2026-12-12",
  "falhas": [
-  "2026-12-06: ConnectTimeout: HTTPSConnectionPool(host='ftp.cptec.inpe.br', port=443): Max retries exceeded with url: /modelos/tempo/MERGE/GPM/DAILY/2026/12/MERGE_CPTEC_20261206.grib2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ftp.cptec.inpe.br', port=443) at 0x7879774250a0>, 'Connection to ftp.cptec.inpe.br timed out. (connect timeout=10)'))",
-  "2026-12-07: ConnectTimeout: HTTPSConnectionPool(host='ftp.cptec.inpe.br', port=443): Max retries exceeded with url: /modelos/tempo/MERGE/GPM/DAILY/2026/12/MERGE_CPTEC_20261207.grib2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ftp.cptec.inpe.br', port=443) at 0x787976ec5880>, 'Connection to ftp.cptec.inpe.br timed out. (connect timeout=10)'))",
-  "2026-12-08: ConnectTimeout: HTTPSConnectionPool(host='ftp.cptec.inpe.br', port=443): Max retries exceeded with url: /modelos/tempo/MERGE/GPM/DAILY/2026/12/MERGE_CPTEC_20261208.grib2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ftp.cptec.inpe.br', port=443) at 0x787976ec5be0>, 'Connection to ftp.cptec.inpe.br timed out. (connect timeout=10)'))",
-  "2026-12-09: ConnectTimeout: HTTPSConnectionPool(host='ftp.cptec.inpe.br', port=443): Max retries exceeded with url: /modelos/tempo/MERGE/GPM/DAILY/2026/12/MERGE_CPTEC_20261209.grib2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ftp.cptec.inpe.br', port=443) at 0x787976ec5a60>, 'Connection to ftp.cptec.inpe.br timed out. (connect timeout=10)'))",
-  "2026-12-10: ConnectTimeout: HTTPSConnectionPool(host='ftp.cptec.inpe.br', port=443): Max retries exceeded with url: /modelos/tempo/MERGE/GPM/DAILY/2026/12/MERGE_CPTEC_20261210.grib2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ftp.cptec.inpe.br', port=443) at 0x787976ec5d00>, 'Connection to ftp.cptec.inpe.br timed out. (connect timeout=10)'))",
-  "2026-12-11: ConnectTimeout: HTTPSConnectionPool(host='ftp.cptec.inpe.br', port=443): Max retries exceeded with url: /modelos/tempo/MERGE/GPM/DAILY/2026/12/MERGE_CPTEC_20261211.grib2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ftp.cptec.inpe.br', port=443) at 0x787976ec6060>, 'Connection to ftp.cptec.inpe.br timed out. (connect timeout=10)'))",
-  "2026-12-12: ConnectTimeout: HTTPSConnectionPool(host='ftp.cptec.inpe.br', port=443): Max retries exceeded with url: /modelos/tempo/MERGE/GPM/DAILY/2026/12/MERGE_CPTEC_20261212.grib2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ftp.cptec.inpe.br', port=443) at 0x787976ec6390>, 'Connection to ftp.cptec.inpe.br timed out. (connect timeout=10)'))",
-  "2026-12-13: ConnectTimeout: HTTPSConnectionPool(host='ftp.cptec.inpe.br', port=443): Max retries exceeded with url: /modelos/tempo/MERGE/GPM/DAILY/2026/12/MERGE_CPTEC_20261213.grib2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ftp.cptec.inpe.br', port=443) at 0x787976ec6780>, 'Connection to ftp.cptec.inpe.br timed out. (connect timeout=10)'))"
+  "2026-12-13: ainda não publicado (404)"
  ],
- "meta_grib": {},
+ "meta_grib": {
+  "time": "2026-12-06T12:00:00.000000000",
+  "step": "0 nanoseconds",
+  "valid_time": "2026-12-06T12:00:00.000000000"
+ },
  "citacao": "INPE/CPTEC, produto MERGE (precipitação diária em grade de 0,1°, satélite GPM combinado com pluviômetros), https://ftp.cptec.inpe.br/modelos/tempo/MERGE/GPM/DAILY/",
  "metodo": "area-ponderada-1",
  "conferencia_area": {
@@ -22,5 +19,5 @@
   "area_oficial_km2": 65740.9,
   "dif_area_pct": -0.0
  },
- "atualizado_em": "2026-12-13T01:13:48-03:00"
+ "atualizado_em": "2026-12-13T02:12:12-03:00"
 }
