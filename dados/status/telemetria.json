@@ -51,5 +51,5 @@
   "2652048: ConnectionError: HTTPSConnectionPool(host='telemetriaws1.ana.gov.br', port=443): Max retries exceeded with url: /ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=2652048&dataInicio=12%2F12%2F2026&dataFim=19%2F12%2F2026 (Caused by NewConnectionError(\"HTTPSConnection(host='telemetriaws1.ana.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  ],
  "citacao": "ANA, webservice de telemetria (https://telemetriaws1.ana.gov.br/ServiceANA.asmx), método DadosHidrometeorologicos, dados brutos sem consistência",
- "atualizado_em": "2026-12-19T01:45:32-03:00"
+ "atualizado_em": "2026-12-19T02:10:53-03:00"
 }
