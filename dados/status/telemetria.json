@@ -5,14 +5,6 @@
   "fim": "2026-12-26"
  },
  "estacoes": {
-  "65035001": {
-   "n": 116,
-   "ultimo": "2026-12-23T19:00:00"
-  },
-  "65060001": {
-   "n": 178,
-   "ultimo": "2026-12-26T09:00:00"
-  },
   "65220001": {
    "n": 178,
    "ultimo": "2026-12-26T09:00:00"
@@ -82,8 +74,8 @@
    "ultimo": null
   },
   "65980200": {
-   "n": 710,
-   "ultimo": "2026-12-26T09:15:00"
+   "n": 712,
+   "ultimo": "2026-12-26T09:45:00"
   },
   "65975300": {
    "n": 178,
@@ -177,7 +169,10 @@
  "arquivos": [
   "2026-12.parquet"
  ],
- "erros": [],
+ "erros": [
+  "65035001: HTTPError: 504 Server Error: Gateway Time-out for url: https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=65035001&dataInicio=19%2F12%2F2026&dataFim=26%2F12%2F2026",
+  "65060001: HTTPError: 504 Server Error: Gateway Time-out for url: https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=65060001&dataInicio=19%2F12%2F2026&dataFim=26%2F12%2F2026"
+ ],
  "citacao": "ANA, webservice de telemetria (https://telemetriaws1.ana.gov.br/ServiceANA.asmx), método DadosHidrometeorologicos, dados brutos sem consistência",
- "atualizado_em": "2026-12-26T09:48:44-03:00"
+ "atualizado_em": "2026-12-26T10:16:46-03:00"
 }
