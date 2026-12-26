@@ -5,25 +5,33 @@
   "fim": "2026-12-26"
  },
  "estacoes": {
+  "65035001": {
+   "n": 116,
+   "ultimo": "2026-12-23T19:00:00"
+  },
+  "65060001": {
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
+  },
   "65220001": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65310001": {
-   "n": 185,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 186,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65365801": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65774400": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65803001": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65883051": {
    "n": 185,
@@ -42,48 +50,48 @@
    "ultimo": null
   },
   "65973501": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65983100": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65984000": {
    "n": 0,
    "ultimo": null
   },
   "65987000": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65987001": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65992500": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65992502": {
-   "n": 185,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 186,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65993000": {
    "n": 0,
    "ultimo": null
   },
   "65980200": {
-   "n": 744,
-   "ultimo": "2026-12-26T17:45:00"
+   "n": 746,
+   "ultimo": "2026-12-26T18:15:00"
   },
   "65975300": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65960001": {
-   "n": 186,
-   "ultimo": "2026-12-26T17:00:00"
+   "n": 187,
+   "ultimo": "2026-12-26T18:00:00"
   },
   "65889700": {
    "n": 185,
@@ -169,10 +177,7 @@
  "arquivos": [
   "2026-12.parquet"
  ],
- "erros": [
-  "65035001: HTTPError: 504 Server Error: Gateway Time-out for url: https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=65035001&dataInicio=19%2F12%2F2026&dataFim=26%2F12%2F2026",
-  "65060001: HTTPError: 504 Server Error: Gateway Time-out for url: https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=65060001&dataInicio=19%2F12%2F2026&dataFim=26%2F12%2F2026"
- ],
+ "erros": [],
  "citacao": "ANA, webservice de telemetria (https://telemetriaws1.ana.gov.br/ServiceANA.asmx), método DadosHidrometeorologicos, dados brutos sem consistência",
- "atualizado_em": "2026-12-26T18:14:15-03:00"
+ "atualizado_em": "2026-12-26T18:37:49-03:00"
 }
