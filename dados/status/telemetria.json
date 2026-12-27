@@ -9,14 +9,6 @@
    "n": 92,
    "ultimo": "2026-12-23T19:00:00"
   },
-  "65060001": {
-   "n": 181,
-   "ultimo": "2026-12-27T12:00:00"
-  },
-  "65220001": {
-   "n": 181,
-   "ultimo": "2026-12-27T12:00:00"
-  },
   "65310001": {
    "n": 180,
    "ultimo": "2026-12-27T12:00:00"
@@ -82,8 +74,8 @@
    "ultimo": null
   },
   "65980200": {
-   "n": 723,
-   "ultimo": "2026-12-27T12:30:00"
+   "n": 724,
+   "ultimo": "2026-12-27T12:45:00"
   },
   "65975300": {
    "n": 181,
@@ -177,7 +169,10 @@
  "arquivos": [
   "2026-12.parquet"
  ],
- "erros": [],
+ "erros": [
+  "65060001: HTTPError: 500 Server Error: Internal Server Error for url: https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=65060001&dataInicio=20%2F12%2F2026&dataFim=27%2F12%2F2026",
+  "65220001: HTTPError: 500 Server Error: Internal Server Error for url: https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=65220001&dataInicio=20%2F12%2F2026&dataFim=27%2F12%2F2026"
+ ],
  "citacao": "ANA, webservice de telemetria (https://telemetriaws1.ana.gov.br/ServiceANA.asmx), método DadosHidrometeorologicos, dados brutos sem consistência",
- "atualizado_em": "2026-12-27T12:59:37-03:00"
+ "atualizado_em": "2026-12-27T13:12:34-03:00"
 }
