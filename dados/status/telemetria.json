@@ -53,6 +53,10 @@
    "n": 176,
    "ultimo": "2027-01-02T07:00:00"
   },
+  "65983100": {
+   "n": 176,
+   "ultimo": "2027-01-02T07:00:00"
+  },
   "65984000": {
    "n": 0,
    "ultimo": null
@@ -174,9 +178,7 @@
   "2026-12.parquet",
   "2027-01.parquet"
  ],
- "erros": [
-  "65983100: HTTPError: 500 Server Error: Internal Server Error for url: https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=65983100&dataInicio=26%2F12%2F2026&dataFim=02%2F01%2F2027"
- ],
+ "erros": [],
  "citacao": "ANA, webservice de telemetria (https://telemetriaws1.ana.gov.br/ServiceANA.asmx), método DadosHidrometeorologicos, dados brutos sem consistência",
- "atualizado_em": "2027-01-02T08:12:40-03:00"
+ "atualizado_em": "2027-01-02T08:15:42-03:00"
 }
